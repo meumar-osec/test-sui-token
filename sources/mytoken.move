@@ -4,6 +4,7 @@
 /// symbol: MT
 /// description: This is testing
 /// is_frozen: true
+///
 
 module Mytoken::mytoken {
     use sui::coin::{Self, TreasuryCap};
